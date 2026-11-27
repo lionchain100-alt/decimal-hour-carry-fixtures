@@ -1,0 +1,9 @@
+case_id,decimal_hours_input,expected_total_minutes,expected_hours,expected_minutes
+zero,0,0,0,0
+tenth,0.1,6,0,6
+notation_trap,7.45,447,7,27
+three_quarters,7.75,465,7,45
+carry,1.9999,120,2,0
+half_minute,0.025,2,0,2
+third,2.333,140,2,20
+late_carry,8.999,540,9,0
